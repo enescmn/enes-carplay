@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+keystore.properties
+.netlify/
+.idea/
+*.pk8
+*.p7b

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr" data-repo="enescmn/enes-carplay">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enes CarPlay</title>
+<meta name="description" content="POCO X3 NFC'yi araç ekranına hazırlayan Türkçe başlangıç uygulaması. CarPlay bağlantısını ayrı kurulan DiPlay sağlar.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#10151c,#f2f5f9);--soft:light-dark(#4b5868,#a9b5c4);--line:light-dark(#d9dfe6,#2b333e);--go:#35d07f;--link:light-dark(#0b7a43,#35d07f)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,68px) max(5vw,18px)}
+.in{max-width:1120px;margin:auto}
+.top{background:#0e1116;color:#f2f5f9}
+.hero{display:grid;gap:36px;align-items:center}
+.brand{display:flex;gap:12px;align-items:center;font-weight:700;margin-bottom:28px}
+.brand img{width:44px;height:44px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.06;margin:0 0 16px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(25px,3.4vw,34px);line-height:1.15;margin:0 0 18px;letter-spacing:-.01em}
+h3{font-size:18px;margin:0 0 4px}
+p{margin:0 0 14px;max-width:66ch}
+.top p{color:#b8c3d1}
+a{color:var(--link)}.top a{color:var(--go)}
+.btns{display:grid;gap:12px;margin:24px 0 12px}
+.btn{display:block;padding:16px 22px;border-radius:14px;font-weight:700;text-align:center;text-decoration:none;border:2px solid var(--go)}
+.top .btn.main{background:var(--go);color:#07150d}
+small{font-size:14px;color:#b8c3d1;display:block}
+.cols{display:grid;gap:28px clamp(28px,5vw,64px)}
+ol,ul{margin:0;padding-left:22px}li{margin-bottom:12px;padding-left:4px}
+.note{border-top:1px solid var(--line)}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:12px 12px 12px 0;border-bottom:1px solid var(--line)}
+code{overflow-wrap:anywhere;font:15px/1.5 ui-monospace,Consolas,monospace}
+footer{color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+a:focus-visible{outline:3px solid var(--go);outline-offset:3px}
+@media(min-width:760px){.hero{grid-template-columns:1fr 1.05fr}.cols{grid-template-columns:1fr 1fr}.btns{grid-template-columns:auto auto;justify-content:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in hero">
+<div>
+<div class="brand"><img src="/logo.svg" alt="">Enes CarPlay</div>
+<h1>POCO'nu araç ekranına hazırla</h1>
+<p>Enes CarPlay telefonu denetler, eksik ayarı gösterir ve CarPlay'i tek düğmeyle açar. Bağlantıyı ayrı kurulan DiPlay uygulaması sağlar, bu yüzden ikisi de gerekir.</p>
+<div class="btns">
+<a class="btn main" href="/indir">1. Enes CarPlay APK indir</a>
+<a class="btn" href="https://github.com/shihabal3amri/DiPlay/releases/tag/v0.2.23">2. Resmi DiPlay sayfası</a>
+</div>
+<small id="version" role="status">Son sürüm bilgisi yükleniyor…</small>
+</div>
+<svg viewBox="0 0 560 300" role="img" aria-label="Yatay duran telefonda Enes CarPlay başlangıç ekranı çizimi">
+<rect x="6" y="14" width="548" height="256" rx="34" fill="#2b333e"/><rect x="16" y="24" width="528" height="236" rx="26" fill="#0e1116"/><circle cx="36" cy="142" r="6" fill="#2b333e"/>
+<g font-family="system-ui,Roboto,sans-serif"><text x="62" y="76" fill="#35d07f" font-size="15" font-weight="700">Enes CarPlay</text><text x="60" y="136" fill="#f2f5f9" font-size="56" font-weight="300">18:42</text><text x="62" y="162" fill="#9aa7b8" font-size="12">Hazır. CarPlay'i DiPlay uygulaması açar.</text>
+<rect x="60" y="180" width="204" height="46" rx="12" fill="#35d07f"/><text x="162" y="209" fill="#0e1116" font-size="17" font-weight="700" text-anchor="middle">CarPlay'i başlat</text>
+<g fill="#181d25"><rect x="288" y="46" width="236" height="42" rx="10"/><rect x="288" y="95" width="236" height="42" rx="10"/><rect x="288" y="144" width="236" height="42" rx="10"/><rect x="288" y="193" width="236" height="42" rx="10"/></g>
+<g fill="#35d07f" font-size="17" font-weight="700"><text x="302" y="73">✓</text><text x="302" y="122">✓</text><text x="302" y="171">✓</text><text x="302" y="220">✓</text></g>
+<g fill="#f2f5f9" font-size="14"><text x="330" y="72">DiPlay alıcısı</text><text x="330" y="121">Bluetooth</text><text x="330" y="170">Eşleşmiş telefon</text><text x="330" y="219">Wi-Fi</text></g></g></svg>
+</div></header>
+
+<main>
+<section class="band"><div class="in cols">
+<div><h2>Kurulum</h2><ol>
+<li>Bu sayfayı POCO'da aç. İki uygulamayı da indirip kur. Android "bilinmeyen uygulama" izni isterse yalnızca tarayıcın için ver.</li>
+<li>iPhone'u POCO'nun Bluetooth ayarlarından eşleştir.</li>
+<li>İki telefonda da Wi-Fi ve Bluetooth açık kalsın. POCO'nun erişim noktasını kapat.</li>
+<li>DiPlay'i aç, izinleri ver ve <b>Kurulumu atla</b>'ya dokun.</li>
+<li><b>Bağlantı kurulumu</b>'nda <b>Wi-Fi Direct</b>'i seç. <b>iPhone seç</b> ile telefonunu işaretle, sonra <b>Telefonu bağla</b>'ya dokun.</li>
+<li>Bağlanınca <b>DiPlay açıldığında bağlan</b> ve <b>Hoparlörden aramalar</b> ayarlarını aç.</li>
+</ol></div>
+<div><h2>Özellikler</h2><ul>
+<li>DiPlay'in kurulu, güncel ve resmi imzalı olduğunu denetler.</li>
+<li>Bluetooth, eşleşmiş telefon, Wi-Fi, 5 GHz ve pil kısıtlamasını gösterir.</li>
+<li>Eksik satıra dokununca ilgili ayarı açar.</li>
+<li>İstersen açılınca 3 saniye sonra DiPlay'i kendisi başlatır.</li>
+<li>Yatay ekran, Türkçe arayüz. İnternet izni istemez.</li>
+</ul></div>
+</div></section>
+
+<section class="band note"><div class="in"><h2>Desteklenen cihazlar</h2>
+<table><tr><th>Cihaz</th><th>Durum</th></tr>
+<tr><td>POCO X3 NFC</td><td>Hedef cihaz. CarPlay bağlantısı henüz denenmedi.</td></tr>
+<tr><td>Android 10 ve üzeri telefonlar</td><td>Enes CarPlay kurulabilir. CarPlay, DiPlay'in o cihazdaki uyumuna bağlıdır.</td></tr>
+<tr><td>iPhone 16 Pro Max</td><td>DiPlay kayıtlarında bir araçta geçiyor. POCO X3 NFC ile denenmedi.</td></tr>
+</table></div></section>
+
+<section class="band note"><div class="in cols">
+<div><h2>Bilinen sınırlar</h2><ul>
+<li>Enes CarPlay tek başına CarPlay alıcısı değildir. İçinde Apple MFi sertifikası veya anahtarı yoktur.</li>
+<li>DiPlay Apple onaylı değildir. Geliştiricisi, APK'daki kimliğin açık bir firmware'den çıkarıldığını ve gelecekte kabul edileceğinin belirsiz olduğunu yazıyor.</li>
+<li>Bir iOS güncellemesi bağlantıyı bozabilir.</li>
+<li>Bir Xiaomi kullanıcısı, bağlantı çalışırken yatay görünümde sorun bildirdi.</li>
+</ul></div>
+<div><h2>Sürümler ve doğrulama</h2>
+<h3>SHA-256, son Enes CarPlay APK'sı</h3><p><code id="hash">Yükleniyor…</code></p>
+<h3>SHA-256, resmi DiPlay 0.2.23</h3><p><code>689a9183f13b02399780069f7268361594e2964cc28709ce958d45ea97e3baed</code></p>
+<h3>Sürüm geçmişi</h3><ul id="history"><li><a href="https://github.com/enescmn/enes-carplay/releases">Tüm sürümler GitHub'da</a></li></ul></div>
+</div></section>
+</main>
+<footer class="band"><div class="in"><p><a href="https://github.com/enescmn/enes-carplay">Kaynak kodu</a>, GPL-3.0. Apple, CarPlay ve iPhone, Apple Inc. markalarıdır. Bu proje Apple veya DiPlay ile bağlantılı değildir.</p></div></footer>
+<script src="/app.js"></script>
+</body>
+</html>

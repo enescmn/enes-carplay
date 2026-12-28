@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Enes CarPlay</string>
+    <string name="start">CarPlay\'i başlat</string>
+    <string name="install_diplay">Önce DiPlay\'i kur</string>
+    <string name="cancel_auto">Vazgeç (%1$d)</string>
+    <string name="auto_start">Açılınca DiPlay\'i otomatik başlat</string>
+    <string name="guide">Kurulum adımları</string>
+    <string name="about">Hakkında</string>
+    <string name="close">Kapat</string>
+    <string name="summary_ready">Hazır. CarPlay\'i DiPlay uygulaması açar.</string>
+    <string name="summary_missing">Eksik adım: %1$d. Satıra dokunup düzelt.</string>
+    <string name="cannot_open">Bu ekran telefonda açılamadı. Ayarlar\'dan elle aç.</string>
+    <string name="c_diplay">DiPlay alıcısı</string>
+    <string name="diplay_ok">Sürüm %1$s, resmi imza doğrulandı</string>
+    <string name="diplay_missing">Kurulu değil. Resmi sürüm sayfasını açmak için dokun</string>
+    <string name="diplay_foreign">İmza resmi DiPlay ile eşleşmiyor. Kaldırıp resmi sürümü kur</string>
+    <string name="diplay_old">Sürüm %1$s eski. MIUI için en az 0.2.19 gerekir</string>
+    <string name="c_bt">Bluetooth</string>
+    <string name="on">Açık</string>
+    <string name="off_tap">Kapalı. Açmak için dokun</string>
+    <string name="c_phone">Eşleşmiş telefon</string>
+    <string name="phone_ok">%1$s</string>
+    <string name="phone_none">Yok. iPhone\'u Bluetooth ayarlarından eşleştir</string>
+    <string name="phone_perm">Görmek için izin ver</string>
+    <string name="c_wifi">Wi-Fi</string>
+    <string name="wifi_ok">Açık, 5 GHz ve Wi-Fi Direct destekleniyor</string>
+    <string name="wifi_no5">Açık ama 5 GHz desteklenmiyor, görüntü takılabilir</string>
+    <string name="wifi_nop2p">Wi-Fi Direct yok. DiPlay\'de erişim noktası kullan</string>
+    <string name="c_battery">DiPlay pil kısıtlaması</string>
+    <string name="battery_ok">Kısıtlama yok</string>
+    <string name="battery_bad">Kısıtlı. MIUI bağlantıyı kesebilir, dokunup kaldır</string>
+    <string name="battery_na">DiPlay kurulunca denetlenir</string>
+    <string name="guide_text">1. Resmi DiPlay\'i kur ve istediği izinleri ver.\n\n2. iPhone\'u bu telefonun Bluetooth ayarlarından eşleştir.\n\n3. İki telefonda da Wi-Fi ve Bluetooth açık kalsın. Bu telefonun erişim noktasını kapat.\n\n4. DiPlay\'de Kurulumu atla\'ya dokun. Bağlantı kurulumu\'nda Wi-Fi Direct\'i seç.\n\n5. iPhone seç ile telefonunu işaretle, sonra Telefonu bağla\'ya dokun.\n\n6. Bağlantı kurulunca DiPlay\'de şunları aç: DiPlay açıldığında bağlan, Hoparlörden aramalar, Çentik ve yuvarlak köşelerden kaçın.\n\nBağlanmazsa DiPlay\'de Teşhis raporunu kaydet\'i kullan.</string>
+    <string name="about_text">Enes CarPlay %1$s\n\nBu uygulama tek başına CarPlay alıcısı değildir. Telefonu hazırlar, denetler ve ayrı kurulan DiPlay uygulamasını açar. CarPlay görüntüsü, sesi ve dokunmatiği DiPlay\'e aittir.\n\nEnes CarPlay içinde Apple MFi sertifikası veya özel anahtar yoktur ve DiPlay APK\'sı dağıtılmaz. DiPlay Apple onaylı değildir. Bir iOS güncellemesi çalışmasını durdurabilir.\n\nLisans: GPL-3.0. Apple, CarPlay ve iPhone, Apple Inc. markalarıdır. Bu proje Apple veya DiPlay ile bağlantılı değildir.</string>
+</resources>
